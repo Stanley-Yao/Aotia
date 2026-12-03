@@ -1,0 +1,23 @@
+{
+  "environment": "production",
+  "siteURL": "https://aotia.app",
+  "checkoutEnabled": false,
+  "prices": [
+    {
+      "id": "price_intro_example",
+      "amount": 499,
+      "seats": 1
+    },
+    {
+      "id": "price_regular_example",
+      "amount": 999,
+      "seats": 1
+    }
+  ],
+  "promotion": {
+    "introductoryPrice": "price_intro_example",
+    "regularPrice": "price_regular_example",
+    "endsAt": 1796716800
+  },
+  "automaticTax": false
+}

@@ -1,0 +1,36 @@
+{
+  "name": "ai-offline-translator-infrastructure",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "pretest": "npm run bundle && npm run bundle:licensing && npm run bundle:crashes",
+    "bundle": "esbuild lambda/handler.mjs --bundle --platform=node --target=node22 --format=cjs --outfile=dist/lambda/index.js",
+    "bundle:licensing": "esbuild lambda/licensing/handler.mjs --bundle --platform=node --target=node22 --format=cjs --outfile=dist/licensing/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs && tsx --test tests/*.test.ts",
+    "synth": "cdk synth --strict",
+    "diff": "cdk diff",
+    "deploy": "cdk deploy --outputs-file deployment-outputs.json",
+    "bundle:crashes": "esbuild lambda/crashes/handler.mjs --bundle --platform=node --target=node22 --format=cjs --outfile=dist/crashes/index.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-cloudwatch": "3.1146.0",
+    "@aws-sdk/client-dynamodb": "3.1147.0",
+    "@aws-sdk/client-lambda": "3.1147.0",
+    "@aws-sdk/client-sesv2": "3.1147.0",
+    "@aws-sdk/client-ssm": "3.1147.0",
+    "@aws-sdk/client-sts": "3.1147.0",
+    "@aws-sdk/credential-providers": "3.1147.0",
+    "@aws-sdk/lib-dynamodb": "3.1147.0",
+    "aws-cdk-lib": "2.272.0",
+    "constructs": "10.8.1",
+    "stripe": "23.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.7",
+    "aws-cdk": "2.1144.0",
+    "esbuild": "0.28.2",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3"
+  }
+}

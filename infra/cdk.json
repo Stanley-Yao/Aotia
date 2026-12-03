@@ -1,0 +1,8 @@
+{
+  "app": "npx tsx bin/app.ts",
+  "context": {
+    "@aws-cdk/aws-cloudfront:useOac": true,
+    "cli-telemetry": false,
+    "region": "us-west-2"
+  }
+}

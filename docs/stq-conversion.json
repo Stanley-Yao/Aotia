@@ -1,0 +1,11 @@
+{
+  "original": "Hy-MT2-1.8B-1.25Bit.gguf",
+  "originalSHA256": "cc497fe8f033b52b3b8b00a7669e9661435432f9d4cd43f7ed24400c01507a93",
+  "derived": "Hy-MT2-1.8B-1.25Bit-STQ43.gguf",
+  "derivedSHA256": "e482a38ceaaf8420573483c96ddc8449922b5f5de6a8023b70316e65d41e6de7",
+  "bytes": 461860800,
+  "payloadOffset": 5090208,
+  "payloadSHA256": "5ab383ce54adddcbcfbb400aacb5b457005c43f71304291889a61074f5686b2d",
+  "headerFieldsChanged": 225,
+  "note": "224 tensor IDs 42\u219243; general.file_type 41\u219242. No weight payload changes."
+}

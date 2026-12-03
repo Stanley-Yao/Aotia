@@ -1,0 +1,16 @@
+{
+  "environment": "sandbox",
+  "siteURL": "https://aotia.app",
+  "currentPrice": "price_sandbox_example",
+  "prices": [
+    {
+      "id": "price_sandbox_example",
+      "amount": 499,
+      "seats": 1
+    }
+  ],
+  "automaticTax": false,
+  "deliveryEmailAllowlist": [
+    "success@simulator.amazonses.com"
+  ]
+}
